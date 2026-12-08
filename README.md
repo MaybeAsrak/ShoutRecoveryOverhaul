@@ -6,10 +6,10 @@ Requires Perk Entry Point Extender, Address Library, po3 tweaks (version greater
 
 ## Build
 
-Needs Visual Studio 2022 or later and [xmake](https://xmake.io) 3.0 or later.
+Built with Visual Studio 2026 and [xmake](https://xmake.io) 3.1. From PowerShell:
 
 ```
-git clone --recurse-submodules <this repo>
+git submodule update --init
 xmake
 ```
 
