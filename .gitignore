@@ -12,6 +12,9 @@
 out
 build
 cmake-build*
+.xmake
+vsxmake*
+compile_commands.json
 *.dll
 *.pdb
 
