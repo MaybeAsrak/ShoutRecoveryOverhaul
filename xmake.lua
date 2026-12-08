@@ -13,9 +13,6 @@ set_defaultarchs("windows|x64")
 add_rules("mode.debug", "mode.releasedbg")
 set_defaultmode("releasedbg")
 
--- keep package versions fixed (xmake-requires.lock)
-set_policy("package.requires_lock", true)
-
 -- one DLL for SE and AE; no VR
 set_config("skyrim_se", true)
 set_config("skyrim_ae", true)
